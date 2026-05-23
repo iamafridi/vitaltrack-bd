@@ -1,0 +1,295 @@
+@import "tailwindcss";
+
+/* ============================================================
+   VITALTRACK BD — DYNAMIC THEME SYSTEM (Tailwind v4)
+   ============================================================ */
+
+:root {
+  /* ── Light Palette (Source) ─────────────────────────── */
+  --bg-color:                #F4F7FB;
+  --surf-color:              #FFFFFF;
+  --surf-dim:                #E8EFF7;
+  --surf-lowest:             #FFFFFF;
+  --surf-low:                #EDF4FB;
+  --surf-container:          #E4EDF7;
+  --surf-high:               #D9E7F3;
+  --surf-highest:            #CDDDE9;
+  --surf-variant:            #DDE8F4;
+  --surf-bright:             #FFFFFF;
+
+  --prim-color:              #1A6FA8;
+  --prim-fixed:              #0D5A8A;
+  --prim-fixed-dim:          #1462A0;
+  --prim-container:          #D0E8F7;
+  --on-prim:                 #FFFFFF;
+  --on-prim-fixed:           #FFFFFF;
+  --on-prim-container:       #023859;
+
+  --sec-color:               #1B8A4E;
+  --sec-container:           #D4F0E0;
+  --on-sec:                  #FFFFFF;
+  --on-sec-container:        #0A3D21;
+
+  --tert-color:              #B87400;
+  --tert-container:          #FDEBC8;
+  --on-tert:                 #FFFFFF;
+  --on-tert-container:       #4D3000;
+
+  --err-color:               #C0392B;
+  --err-container:           #FDECEA;
+  --on-err:                  #FFFFFF;
+  --on-err-container:        #7B1C16;
+
+  --on-bg:                   #1A2B3C;
+  --on-surf:                 #1A2B3C;
+  --on-surf-variant:         #4A6478;
+  --out-line:                #8BA3B5;
+  --out-line-variant:        #D0DDE8;
+}
+
+html.dark {
+  /* ── Dark Palette (Source) ──────────────────────────── */
+  --bg-color:                #0D1821;
+  --surf-color:              #0D1821;
+  --surf-dim:                #0D1821;
+  --surf-lowest:             #0A1018;
+  --surf-low:                #111C2B;
+  --surf-container:          #1E293B;
+  --surf-high:               #243044;
+  --surf-highest:            #2A3650;
+  --surf-variant:            #1E293B;
+  --surf-bright:             #2A3650;
+
+  --prim-color:              #1A6FA8;
+  --prim-fixed:              #5BA8D4;
+  --prim-fixed-dim:          #3D8FBF;
+  --prim-container:          #153C5A;
+  --on-prim:                 #FFFFFF;
+  --on-prim-fixed:           #FFFFFF;
+  --on-prim-container:       #A8D8F0;
+
+  --sec-color:               #27AE60;
+  --sec-container:           #1A4D30;
+  --on-sec:                  #FFFFFF;
+  --on-sec-container:        #A3E4B8;
+
+  --tert-color:              #F39C12;
+  --tert-container:          #4D3000;
+  --on-tert:                 #FFFFFF;
+  --on-tert-container:       #FAD390;
+
+  --err-color:               #E74C3C;
+  --err-container:           #4D1A15;
+  --on-err:                  #FFFFFF;
+  --on-err-container:        #FFADA6;
+
+  --on-bg:                   #E2E8F0;
+  --on-surf:                 #E2E8F0;
+  --on-surf-variant:         #8FA3B1;
+  --out-line:                #3A4D5C;
+  --out-line-variant:        #233040;
+}
+
+@theme inline {
+  /* ── Mapping Theme Tokens to Source Variables ───────── */
+  --color-background:                var(--bg-color);
+  --color-surface:                   var(--surf-color);
+  --color-surface-dim:               var(--surf-dim);
+  --color-surface-container-lowest:  var(--surf-lowest);
+  --color-surface-container-low:     var(--surf-low);
+  --color-surface-container:         var(--surf-container);
+  --color-surface-container-high:    var(--surf-high);
+  --color-surface-container-highest: var(--surf-highest);
+  --color-surface-variant:           var(--surf-variant);
+  --color-surface-bright:            var(--surf-bright);
+
+  --color-primary:                   var(--prim-color);
+  --color-primary-fixed:             var(--prim-fixed);
+  --color-primary-fixed-dim:         var(--prim-fixed-dim);
+  --color-primary-container:         var(--prim-container);
+  --color-on-primary:                var(--on-prim);
+  --color-on-primary-fixed:          var(--on-prim-fixed);
+  --color-on-primary-container:      var(--on-prim-container);
+
+  --color-secondary:                 var(--sec-color);
+  --color-secondary-container:       var(--sec-container);
+  --color-on-secondary:              var(--on-sec);
+  --color-on-secondary-container:    var(--on-sec-container);
+
+  --color-tertiary:                  var(--tert-color);
+  --color-tertiary-container:        var(--tert-container);
+  --color-on-tertiary:               var(--on-tert);
+  --color-on-tertiary-container:     var(--on-tert-container);
+
+  --color-error:                     var(--err-color);
+  --color-error-container:           var(--err-container);
+  --color-on-error:                  var(--on-err);
+  --color-on-error-container:        var(--on-err-container);
+
+  --color-on-background:             var(--on-bg);
+  --color-on-surface:                var(--on-surf);
+  --color-on-surface-variant:        var(--on-surf-variant);
+  --color-outline:                   var(--out-line);
+  --color-outline-variant:           var(--out-line-variant);
+
+  /* ── Radius & Spacing ────────────────────────────────── */
+  --radius-DEFAULT: 0.375rem;
+  --radius-lg:      0.625rem;
+  --radius-xl:      0.875rem;
+  --radius-full:    9999px;
+
+  --spacing-xs:               4px;
+  --spacing-sm:               10px;
+  --spacing-base:             8px;
+  --spacing-md:               20px;
+  --spacing-lg:               36px;
+  --spacing-xl:               56px;
+  --spacing-gutter:           16px;
+  --spacing-container-margin: 20px;
+
+  /* ── Typography ──────────────────────────────────────── */
+  --font-display-xl:  "DM Sans", sans-serif;
+  --font-headline-lg: "DM Sans", sans-serif;
+  --font-headline-md: "DM Sans", sans-serif;
+  --font-data-heavy:  "DM Sans", sans-serif;
+  --font-body-lg:     "Inter", sans-serif;
+  --font-body-md:     "Inter", sans-serif;
+  --font-label-sm:    "Inter", sans-serif;
+
+  --text-display-xl:                   42px;
+  --text-display-xl--line-height:      1.1;
+  --text-display-xl--letter-spacing:  -0.02em;
+  --text-display-xl--font-weight:      700;
+
+  --text-headline-lg:                  30px;
+  --text-headline-lg--line-height:     1.2;
+  --text-headline-lg--font-weight:     600;
+
+  --text-headline-md:                  22px;
+  --text-headline-md--line-height:     1.3;
+  --text-headline-md--font-weight:     600;
+
+  --text-data-heavy:                   38px;
+  --text-data-heavy--line-height:      1;
+  --text-data-heavy--letter-spacing:  -0.03em;
+  --text-data-heavy--font-weight:      700;
+
+  --text-body-lg:                      17px;
+  --text-body-lg--line-height:         1.65;
+  --text-body-lg--font-weight:         400;
+
+  --text-body-md:                      15px;
+  --text-body-md--line-height:         1.55;
+  --text-body-md--font-weight:         400;
+
+  --text-label-sm:                     12px;
+  --text-label-sm--line-height:        1.2;
+  --text-label-sm--letter-spacing:     0.04em;
+  --text-label-sm--font-weight:        600;
+}
+
+/* ── Smooth scroll ────────────────────────────────────── */
+html { scroll-behavior: smooth; }
+
+/* ── Base body ────────────────────────────────────────── */
+body {
+  @apply bg-background text-on-background min-h-screen flex flex-col antialiased;
+  font-family: var(--font-body), "Inter", sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+}
+body * { font-family: var(--font-body), "Inter", sans-serif; }
+
+h1,h2,h3,h4,h5,h6,
+.font-display-xl,.font-headline-lg,.font-headline-md,.font-data-heavy {
+  font-family: var(--font-heading), "DM Sans", sans-serif;
+}
+
+/* ── Bengali font override ────────────────────────────── */
+.lang-bn {
+  font-family: var(--font-bengali), "Noto Serif Bengali", serif !important;
+}
+
+/* Ensure icons are NEVER overridden by the Bengali font */
+.material-symbols-outlined, 
+.material-symbols-outlined * {
+  font-family: 'Material Symbols Outlined' !important;
+  font-feature-settings: 'liga';
+}
+
+/* Fine-tune BN typography to prevent misplacement */
+.lang-bn h1, .lang-bn h2, .lang-bn h3 {
+  line-height: 1.3;
+  letter-spacing: 0;
+}
+
+.lang-bn p, .lang-bn span, .lang-bn div {
+  line-height: 1.6;
+}
+
+/* Fix vertical alignment for icons and text */
+.material-symbols-outlined {
+  vertical-align: middle;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex.items-center .material-symbols-outlined {
+  margin-top: -0.1em; /* Slight nudge for better optical alignment with BN text */
+}
+
+/* ── Triage severity badges ───────────────────────────── */
+.badge-critical {
+  background: color-mix(in srgb, var(--err-color) 10%, transparent);
+  color: var(--err-color);
+  border: 1px solid color-mix(in srgb, var(--err-color) 30%, transparent);
+  border-radius: 4px;
+  padding: 2px 8px; font-size: 11px; font-weight: 700;
+  letter-spacing: 0.05em; text-transform: uppercase;
+}
+.badge-warning {
+  background: color-mix(in srgb, var(--tert-color) 10%, transparent);
+  color: var(--tert-color);
+  border: 1px solid color-mix(in srgb, var(--tert-color) 30%, transparent);
+  border-radius: 4px;
+  padding: 2px 8px; font-size: 11px; font-weight: 700;
+  letter-spacing: 0.05em; text-transform: uppercase;
+}
+.badge-available {
+  background: color-mix(in srgb, var(--sec-color) 10%, transparent);
+  color: var(--sec-color);
+  border: 1px solid color-mix(in srgb, var(--sec-color) 30%, transparent);
+  border-radius: 4px;
+  padding: 2px 8px; font-size: 11px; font-weight: 700;
+  letter-spacing: 0.05em; text-transform: uppercase;
+}
+
+/* ── Status dots ──────────────────────────────────────── */
+.status-dot-available { width:8px;height:8px;border-radius:50%;background:var(--sec-color);box-shadow:0 0 0 3px color-mix(in srgb, var(--sec-color) 20%, transparent);display:inline-block; }
+.status-dot-warning   { width:8px;height:8px;border-radius:50%;background:var(--tert-color);box-shadow:0 0 0 3px color-mix(in srgb, var(--tert-color) 20%, transparent);display:inline-block; }
+.status-dot-critical  { width:8px;height:8px;border-radius:50%;background:var(--err-color);box-shadow:0 0 0 3px color-mix(in srgb, var(--err-color) 20%, transparent);display:inline-block;animation:pulse-status 2s ease-in-out infinite; }
+
+@keyframes pulse-status {
+  0%,100% { box-shadow:0 0 0 3px color-mix(in srgb, var(--err-color) 20%, transparent); }
+  50%      { box-shadow:0 0 0 6px color-mix(in srgb, var(--err-color) 5%, transparent); }
+}
+
+/* ── Scrollbars ───────────────────────────────────────── */
+.custom-scrollbar::-webkit-scrollbar { width:4px; }
+.custom-scrollbar::-webkit-scrollbar-track { background:transparent; }
+.custom-scrollbar::-webkit-scrollbar-thumb { background:var(--out-line); border-radius:20px; opacity:0.5; }
+
+/* ── Card / Glass ─────────────────────────────────────── */
+.card-surface {
+  background-color: var(--surf-container);
+  border: 1px solid var(--out-line-variant);
+  border-radius: 8px;
+}
+
+.glass-panel {
+  background-color: color-mix(in srgb, var(--surf-container) 80%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--out-line-variant);
+}

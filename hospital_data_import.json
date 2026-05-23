@@ -1,0 +1,147 @@
+[
+  {
+    "id": "dmc",
+    "name": "Dhaka Medical College",
+    "location": "Dhaka District",
+    "district": "Dhaka",
+    "division": "Dhaka",
+    "availableIcuBeds": 0,
+    "totalIcuBeds": 50,
+    "availableGeneralBeds": 14,
+    "totalGeneralBeds": 600,
+    "phone": "+880 2-55165088",
+    "address": "Secretariat Road, Dhaka 1000",
+    "isEmergency": true,
+    "occupancyHistory": [85, 90, 88, 95, 98, 97, 92],
+    "doctors": [
+      {
+        "name": "Dr. Ahmed Rahman",
+        "department": "Cardiology",
+        "education": "MBBS, MD (Cardiology)",
+        "bio": "Specialist in interventional cardiology with 15 years of experience.",
+        "rating": 4.8,
+        "chambers": [
+          { "name": "Main Building, Room 204", "contact": "+880 1711-223344" },
+          { "name": "OPD Block B", "contact": "+880 1711-223345" }
+        ]
+      },
+      {
+        "name": "Dr. Sarah Islam",
+        "department": "Neurology",
+        "education": "MBBS, FCPS (Neurology)",
+        "bio": "Expert in neurological disorders and stroke management.",
+        "rating": 4.9,
+        "chambers": [
+          { "name": "Neurology Dept, Room 102", "contact": "+880 1711-556677" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evercare",
+    "name": "Evercare Hospital",
+    "location": "Dhaka",
+    "district": "Dhaka",
+    "division": "Dhaka",
+    "availableIcuBeds": 12,
+    "totalIcuBeds": 32,
+    "availableGeneralBeds": 45,
+    "totalGeneralBeds": 100,
+    "phone": "+880 2-8431300",
+    "address": "Plot 81, Block E, Bashundhara R/A",
+    "isEmergency": false,
+    "occupancyHistory": [60, 65, 70, 68, 62, 60, 58],
+    "doctors": [
+      {
+        "name": "Dr. Karim Ullah",
+        "department": "Orthopedics",
+        "education": "MBBS, MS (Ortho)",
+        "bio": "Renowned orthopedic surgeon specializing in joint replacements.",
+        "rating": 4.7,
+        "chambers": [
+          { "name": "Evercare Specialist Wing", "contact": "+880 1711-998877" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "square",
+    "name": "Square Hospital",
+    "location": "Dhaka",
+    "district": "Dhaka",
+    "division": "Dhaka",
+    "availableIcuBeds": 2,
+    "totalIcuBeds": 20,
+    "availableGeneralBeds": 22,
+    "totalGeneralBeds": 150,
+    "phone": "+880 2-8144400",
+    "address": "18/F, West Panthapath, Dhaka 1205",
+    "isEmergency": true,
+    "occupancyHistory": [75, 80, 85, 82, 88, 90, 85],
+    "doctors": []
+  },
+  {
+    "id": "labaid",
+    "name": "Labaid Specialized",
+    "location": "Dhaka",
+    "district": "Dhaka",
+    "division": "Dhaka",
+    "availableIcuBeds": 5,
+    "totalIcuBeds": 20,
+    "availableGeneralBeds": 30,
+    "totalGeneralBeds": 120,
+    "phone": "+880 2-58610793",
+    "address": "House 06, Road 04, Dhanmondi",
+    "isEmergency": false,
+    "occupancyHistory": [50, 55, 60, 65, 62, 60, 55],
+    "doctors": []
+  },
+  {
+    "id": "kurmitola",
+    "name": "Kurmitola General",
+    "location": "Dhaka",
+    "district": "Dhaka",
+    "division": "Dhaka",
+    "availableIcuBeds": 0,
+    "totalIcuBeds": 40,
+    "availableGeneralBeds": 5,
+    "totalGeneralBeds": 300,
+    "phone": "+880 2-55062347",
+    "address": "Airport Road, Cantonment, Dhaka",
+    "isEmergency": true,
+    "occupancyHistory": [90, 95, 92, 98, 100, 99, 98],
+    "doctors": []
+  },
+  {
+    "id": "bsmmu",
+    "name": "BSMMU (PG Hospital)",
+    "location": "Dhaka",
+    "district": "Dhaka",
+    "division": "Dhaka",
+    "availableIcuBeds": 1,
+    "totalIcuBeds": 20,
+    "availableGeneralBeds": 10,
+    "totalGeneralBeds": 400,
+    "phone": "+880 2-55165760",
+    "address": "Shahbag, Dhaka",
+    "isEmergency": true,
+    "occupancyHistory": [80, 85, 82, 88, 92, 95, 94],
+    "doctors": []
+  },
+  {
+    "id": "osmani",
+    "name": "Sylhet MAG Osmani",
+    "location": "Sylhet",
+    "district": "Sylhet",
+    "division": "Sylhet",
+    "availableIcuBeds": 45,
+    "totalIcuBeds": 100,
+    "availableGeneralBeds": 120,
+    "totalGeneralBeds": 500,
+    "phone": "+880 821-713667",
+    "address": "Sylhet 3100, Bangladesh",
+    "isEmergency": false,
+    "occupancyHistory": [30, 35, 40, 38, 35, 32, 30],
+    "doctors": []
+  }
+]

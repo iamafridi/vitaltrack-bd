@@ -1,0 +1,8 @@
+# Netlify Redirects File
+# Note: Next.js on Netlify uses the Advanced API (Netlify Next.js Runtime) to automatically handle 
+# routing, SSR, and API routes. You typically do not need to add SPA fallbacks (like /* /index.html 200) 
+# for a Next.js application, as it can interfere with server-side rendering and API routes.
+# 
+# You can add custom domain redirects or API proxy rules here if needed:
+# Example: /old-route /new-route 301
+/* /index.html 200
